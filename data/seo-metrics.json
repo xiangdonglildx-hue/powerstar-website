@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T16:13:26.024Z",
+  "lastUpdated": "2026-11-28T15:06:50.061Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -115,11 +115,18 @@
         "position": 23
       },
       {
-        "query": "lumiwall",
-        "impressions": 19,
+        "query": "live voice changer for android",
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 8.526315789473685
+        "position": 9
+      },
+      {
+        "query": "lumiwall",
+        "impressions": 18,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8.5
       },
       {
         "query": "police wallpaper hd 4k for mobile",
@@ -137,17 +144,17 @@
       },
       {
         "query": "power stars app",
-        "impressions": 52,
+        "impressions": 54,
         "clicks": 0,
         "ctr": 0,
-        "position": 6.153846153846154
+        "position": 6.037037037037037
       },
       {
         "query": "power stars download",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 14.25
+        "position": 13.6
       },
       {
         "query": "powerstar",
@@ -162,6 +169,20 @@
         "clicks": 0,
         "ctr": 0,
         "position": 33
+      },
+      {
+        "query": "real time voice changer app",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 31
+      },
+      {
+        "query": "real time voice changer apps",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 43
       },
       {
         "query": "room humidity app",
@@ -186,10 +207,10 @@
       },
       {
         "query": "thermometer app",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 84
+        "position": 51
       },
       {
         "query": "thermometer app android",
@@ -197,6 +218,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 17
+      },
+      {
+        "query": "voice changer live",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 65
       },
       {
         "query": "voice changer tools",
@@ -235,10 +263,9 @@
       }
     ],
     "clicks": {
-      "last7Days": 2,
-      "last30Days": 8,
+      "last7Days": 4,
+      "last30Days": 10,
       "trend": [
-        0,
         0,
         1,
         0,
@@ -266,14 +293,14 @@
         0,
         1,
         0,
-        0
+        0,
+        2
       ]
     },
     "impressions": {
-      "last7Days": 113,
-      "last30Days": 434,
+      "last7Days": 141,
+      "last30Days": 462,
       "trend": [
-        10,
         11,
         16,
         9,
@@ -301,16 +328,11 @@
         20,
         18,
         13,
-        26
+        26,
+        38
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-10-28",
-        "clicks": 0,
-        "impressions": 10,
-        "position": 8.4
-      },
       {
         "date": "2026-10-29",
         "clicks": 0,
@@ -478,16 +500,17 @@
         "clicks": 0,
         "impressions": 26,
         "position": 6.769230769230769
+      },
+      {
+        "date": "2026-11-26",
+        "clicks": 2,
+        "impressions": 38,
+        "position": 17.92105263157895
       }
     ],
-    "avgPosition": 11.518433179723502,
-    "avgCTR": 0.018433179723502304,
+    "avgPosition": 12.112554112554113,
+    "avgCTR": 0.021645021645021644,
     "coverageErrors": [
-      {
-        "url": "https://powerstarapps.com/products/microphone-landing/voice-amplifier-app.html",
-        "impressions": 8,
-        "clicks": 2
-      },
       {
         "url": "https://powerstarapps.com/es/products/voice-changer.html",
         "impressions": 5,
@@ -530,7 +553,7 @@
       },
       {
         "url": "https://powerstarapps.com/pt/",
-        "impressions": 8,
+        "impressions": 9,
         "clicks": 0
       },
       {
@@ -540,7 +563,7 @@
       },
       {
         "url": "https://powerstarapps.com/terms.html",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 0
       }
     ]
@@ -569,7 +592,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-11-27T16:13:26.419Z"
+      "detectedAt": "2026-11-28T15:06:50.449Z"
     }
   ]
 }
