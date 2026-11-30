@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:08:00.605Z",
+  "lastUpdated": "2026-11-30T18:26:41.782Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "4k resolution wallpaper android",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 12.5
+        "position": 13
       },
       {
         "query": "4k wallpaper android",
@@ -52,11 +52,25 @@
         "position": 70
       },
       {
+        "query": "android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5
+      },
+      {
         "query": "android voice changer",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
         "position": 11
+      },
+      {
+        "query": "android voice changer real time",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 38
       },
       {
         "query": "android wallpaper 4k",
@@ -81,10 +95,10 @@
       },
       {
         "query": "best voice changer for android",
-        "impressions": 1,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 10
+        "position": 10.25
       },
       {
         "query": "best voice filter app",
@@ -109,7 +123,7 @@
       },
       {
         "query": "how to set 4k wallpaper on android",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
         "position": 9
@@ -151,17 +165,17 @@
       },
       {
         "query": "live voice changer for android",
-        "impressions": 1,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 9
+        "position": 12.333333333333334
       },
       {
         "query": "lumiwall",
-        "impressions": 20,
+        "impressions": 23,
         "clicks": 0,
         "ctr": 0,
-        "position": 9.6
+        "position": 9.782608695652174
       },
       {
         "query": "police wallpaper hd 4k for mobile",
@@ -179,17 +193,17 @@
       },
       {
         "query": "power stars app",
-        "impressions": 56,
+        "impressions": 60,
         "clicks": 0,
         "ctr": 0,
-        "position": 5.839285714285714
+        "position": 5.583333333333333
       },
       {
         "query": "power stars download",
-        "impressions": 5,
+        "impressions": 7,
         "clicks": 0,
         "ctr": 0,
-        "position": 13.6
+        "position": 11.428571428571429
       },
       {
         "query": "powerstar",
@@ -255,6 +269,13 @@
         "position": 20
       },
       {
+        "query": "starvoicemod",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 28
+      },
+      {
         "query": "temperature app",
         "impressions": 1,
         "clicks": 0,
@@ -297,6 +318,27 @@
         "position": 65
       },
       {
+        "query": "voice changer live android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "query": "voice changer on phone",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 21
+      },
+      {
+        "query": "voice changer real time android",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 13.5
+      },
+      {
         "query": "voice changer tools",
         "impressions": 1,
         "clicks": 0,
@@ -323,20 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 19.666666666666668
-      },
-      {
-        "query": "تحميل",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 16
       }
     ],
     "clicks": {
-      "last7Days": 8,
+      "last7Days": 9,
       "last30Days": 15,
       "trend": [
-        1,
         0,
         0,
         0,
@@ -364,14 +398,14 @@
         0,
         0,
         2,
-        5
+        5,
+        1
       ]
     },
     "impressions": {
-      "last7Days": 166,
-      "last30Days": 502,
+      "last7Days": 224,
+      "last30Days": 564,
       "trend": [
-        16,
         9,
         20,
         33,
@@ -399,16 +433,11 @@
         13,
         26,
         38,
-        51
+        51,
+        78
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-10-30",
-        "clicks": 1,
-        "impressions": 16,
-        "position": 7.625
-      },
       {
         "date": "2026-10-31",
         "clicks": 0,
@@ -576,10 +605,16 @@
         "clicks": 5,
         "impressions": 51,
         "position": 15.784313725490197
+      },
+      {
+        "date": "2026-11-28",
+        "clicks": 1,
+        "impressions": 78,
+        "position": 10.564102564102564
       }
     ],
-    "avgPosition": 12.56772908366534,
-    "avgCTR": 0.029880478087649404,
+    "avgPosition": 12.430851063829786,
+    "avgCTR": 0.026595744680851064,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/es/products/voice-changer.html",
@@ -603,7 +638,7 @@
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 6,
+        "impressions": 7,
         "clicks": 0
       },
       {
@@ -629,11 +664,6 @@
       {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
         "impressions": 3,
-        "clicks": 0
-      },
-      {
-        "url": "https://powerstarapps.com/terms.html",
-        "impressions": 7,
         "clicks": 0
       }
     ]
@@ -662,7 +692,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-11-29T15:08:01.010Z"
+      "detectedAt": "2026-11-30T18:26:42.230Z"
     }
   ]
 }
