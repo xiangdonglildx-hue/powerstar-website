@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T20:46:21.481Z",
+  "lastUpdated": "2026-12-02T01:17:16.872Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -16,6 +16,13 @@
       "https://powerstarapps.com/pt/products/microphone.html"
     ],
     "topKeywords": [
+      {
+        "query": "real time voice changer for gaming android",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 1
+      },
       {
         "query": "4k resolution wallpaper android",
         "impressions": 3,
@@ -143,13 +150,6 @@
         "position": 84
       },
       {
-        "query": "indoor thermometer app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 23
-      },
-      {
         "query": "live call voice changer",
         "impressions": 1,
         "clicks": 0,
@@ -171,11 +171,18 @@
         "position": 12.333333333333334
       },
       {
-        "query": "lumiwall",
-        "impressions": 23,
+        "query": "live voice changer for gaming android",
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 9.782608695652174
+        "position": 10
+      },
+      {
+        "query": "lumiwall",
+        "impressions": 26,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9.846153846153847
       },
       {
         "query": "police wallpaper hd 4k for mobile",
@@ -186,24 +193,24 @@
       },
       {
         "query": "power star",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 1
+        "position": 5.5
       },
       {
         "query": "power stars app",
-        "impressions": 60,
+        "impressions": 63,
         "clicks": 0,
         "ctr": 0,
-        "position": 5.583333333333333
+        "position": 5.666666666666667
       },
       {
         "query": "power stars download",
-        "impressions": 7,
+        "impressions": 8,
         "clicks": 0,
         "ctr": 0,
-        "position": 11.428571428571429
+        "position": 11
       },
       {
         "query": "powerstar",
@@ -227,6 +234,13 @@
         "position": 32.5
       },
       {
+        "query": "real time voice changer android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 22
+      },
+      {
         "query": "real time voice changer app",
         "impressions": 3,
         "clicks": 0,
@@ -241,11 +255,25 @@
         "position": 43
       },
       {
+        "query": "real-time call voice changer mod apk",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 83
+      },
+      {
         "query": "real-time voice changer",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
         "position": 40
+      },
+      {
+        "query": "real-time voice changer android",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.333333333333333
       },
       {
         "query": "room humidity app",
@@ -256,10 +284,10 @@
       },
       {
         "query": "star power app",
-        "impressions": 8,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 12
+        "position": 15.5
       },
       {
         "query": "star power app download",
@@ -337,42 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 13.5
-      },
-      {
-        "query": "voice changer tools",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 89
-      },
-      {
-        "query": "voice disguiser app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 10
-      },
-      {
-        "query": "wallpaper 4k ultra hd android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "query": "which voice changer is best for android",
-        "impressions": 6,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 19.666666666666668
       }
     ],
     "clicks": {
-      "last7Days": 9,
-      "last30Days": 15,
+      "last7Days": 10,
+      "last30Days": 17,
       "trend": [
-        0,
-        0,
         0,
         0,
         0,
@@ -399,15 +397,14 @@
         0,
         2,
         5,
-        1
+        1,
+        2
       ]
     },
     "impressions": {
-      "last7Days": 224,
-      "last30Days": 564,
+      "last7Days": 244,
+      "last30Days": 586,
       "trend": [
-        9,
-        20,
         33,
         13,
         8,
@@ -434,22 +431,11 @@
         26,
         38,
         51,
-        78
+        78,
+        51
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-10-31",
-        "clicks": 0,
-        "impressions": 9,
-        "position": 8.11111111111111
-      },
-      {
-        "date": "2026-11-01",
-        "clicks": 0,
-        "impressions": 20,
-        "position": 11.7
-      },
       {
         "date": "2026-11-02",
         "clicks": 0,
@@ -611,10 +597,16 @@
         "clicks": 1,
         "impressions": 78,
         "position": 10.564102564102564
+      },
+      {
+        "date": "2026-11-29",
+        "clicks": 2,
+        "impressions": 51,
+        "position": 11.843137254901961
       }
     ],
-    "avgPosition": 12.430851063829786,
-    "avgCTR": 0.026595744680851064,
+    "avgPosition": 12.47098976109215,
+    "avgCTR": 0.02901023890784983,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/es/products/voice-changer.html",
@@ -663,7 +655,7 @@
       },
       {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 0
       }
     ]
@@ -692,7 +684,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-11-30T18:26:42.230Z"
+      "detectedAt": "2026-12-02T01:17:17.461Z"
     }
   ]
 }
