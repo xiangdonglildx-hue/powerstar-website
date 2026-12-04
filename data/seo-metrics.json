@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T06:18:53.198Z",
+  "lastUpdated": "2026-12-04T14:24:49.228Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -109,24 +109,24 @@
       },
       {
         "query": "best 4k wallpaper for android",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 8
+        "position": 8.5
       },
       {
         "query": "best voice changer app for android",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 10
+        "position": 10.5
       },
       {
-        "query": "best voice changer apps for android",
+        "query": "best voice changer app for free fire",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 11
+        "position": 7
       },
       {
         "query": "best voice changer for android",
@@ -164,6 +164,13 @@
         "position": 44
       },
       {
+        "query": "good voice changer apps",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 23
+      },
+      {
         "query": "how to set 4k wallpaper on android",
         "impressions": 3,
         "clicks": 0,
@@ -179,10 +186,17 @@
       },
       {
         "query": "istar voice changer",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 26.5
+      },
+      {
+        "query": "koi aur app",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 7
+        "position": 3
       },
       {
         "query": "live call voice changer",
@@ -200,10 +214,10 @@
       },
       {
         "query": "live voice changer for android",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 11.5
+        "position": 11.2
       },
       {
         "query": "live voice changer for gaming android",
@@ -214,10 +228,10 @@
       },
       {
         "query": "lumiwall",
-        "impressions": 30,
+        "impressions": 31,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.166666666666666
+        "position": 10.225806451612904
       },
       {
         "query": "mobile voice changer",
@@ -235,17 +249,17 @@
       },
       {
         "query": "power star",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 7.333333333333333
+        "position": 7.75
       },
       {
         "query": "power stars app",
         "impressions": 65,
         "clicks": 0,
         "ctr": 0,
-        "position": 5.461538461538462
+        "position": 5.338461538461538
       },
       {
         "query": "power stars download",
@@ -260,6 +274,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 11
+      },
+      {
+        "query": "powerstast",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5
       },
       {
         "query": "procesador star audio app",
@@ -277,10 +298,10 @@
       },
       {
         "query": "real time voice changer app",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 32.75
+        "position": 33.4
       },
       {
         "query": "real time voice changer apps",
@@ -288,6 +309,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 43
+      },
+      {
+        "query": "real time voice changers",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7
       },
       {
         "query": "real-time call voice changer mod apk",
@@ -298,10 +326,10 @@
       },
       {
         "query": "real-time voice changer",
-        "impressions": 1,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 40
+        "position": 51.666666666666664
       },
       {
         "query": "real-time voice changer android",
@@ -329,7 +357,7 @@
         "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 15.5
+        "position": 9.5
       },
       {
         "query": "starvoicemod",
@@ -337,41 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 28
-      },
-      {
-        "query": "tem outro app?",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "query": "temperature app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 28
-      },
-      {
-        "query": "thermometer app",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 51
-      },
-      {
-        "query": "thermometer app android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 17
       }
     ],
     "clicks": {
-      "last7Days": 16,
-      "last30Days": 23,
+      "last7Days": 15,
+      "last30Days": 24,
       "trend": [
-        0,
         0,
         0,
         0,
@@ -399,14 +398,14 @@
         1,
         2,
         2,
-        4
+        4,
+        1
       ]
     },
     "impressions": {
-      "last7Days": 354,
-      "last30Days": 689,
+      "last7Days": 371,
+      "last30Days": 731,
       "trend": [
-        13,
         8,
         7,
         9,
@@ -434,16 +433,11 @@
         78,
         51,
         57,
-        79
+        79,
+        55
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-03",
-        "clicks": 0,
-        "impressions": 13,
-        "position": 13.923076923076923
-      },
       {
         "date": "2026-11-04",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 4,
         "impressions": 79,
         "position": 15.215189873417721
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 1,
+        "impressions": 55,
+        "position": 20.236363636363638
       }
     ],
-    "avgPosition": 12.764876632801162,
-    "avgCTR": 0.033381712626995644,
+    "avgPosition": 13.306429548563612,
+    "avgCTR": 0.03283173734610123,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog.html",
@@ -652,6 +652,11 @@
         "clicks": 0
       },
       {
+        "url": "https://powerstarapps.com/products/thermometer-landing/hygrometer-app.html",
+        "impressions": 8,
+        "clicks": 0
+      },
+      {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
         "impressions": 5,
         "clicks": 0
@@ -682,7 +687,16 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-03T06:18:53.632Z"
+      "detectedAt": "2026-12-04T14:24:49.807Z"
+    },
+    {
+      "type": "position_drop",
+      "severity": "P2",
+      "metric": "topKeywords.istar voice changer",
+      "change": 19.5,
+      "threshold": 5,
+      "details": "2 keywords dropped >5 positions. Worst: \"istar voice changer\" from 7.0 to 26.5",
+      "detectedAt": "2026-12-04T14:24:49.807Z"
     }
   ]
 }
