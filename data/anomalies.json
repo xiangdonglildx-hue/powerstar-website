@@ -1,6 +1,6 @@
 {
-  "detectedAt": "2026-12-04T14:24:49.808Z",
-  "totalAnomalies": 2,
+  "detectedAt": "2026-12-05T15:18:06.847Z",
+  "totalAnomalies": 1,
   "anomalies": [
     {
       "type": "indexing_drop",
@@ -9,16 +9,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-04T14:24:49.807Z"
-    },
-    {
-      "type": "position_drop",
-      "severity": "P2",
-      "metric": "topKeywords.istar voice changer",
-      "change": 19.5,
-      "threshold": 5,
-      "details": "2 keywords dropped >5 positions. Worst: \"istar voice changer\" from 7.0 to 26.5",
-      "detectedAt": "2026-12-04T14:24:49.807Z"
+      "detectedAt": "2026-12-05T15:18:06.846Z"
     }
   ],
   "thresholds": {
