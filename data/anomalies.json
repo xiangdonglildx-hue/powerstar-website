@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-05T15:18:06.847Z",
+  "detectedAt": "2026-12-06T15:19:53.368Z",
   "totalAnomalies": 1,
   "anomalies": [
     {
@@ -9,7 +9,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-05T15:18:06.846Z"
+      "detectedAt": "2026-12-06T15:19:53.368Z"
     }
   ],
   "thresholds": {

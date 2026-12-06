@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:18:06.299Z",
+  "lastUpdated": "2026-12-06T15:19:53.018Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -109,10 +109,10 @@
       },
       {
         "query": "best 4k wallpaper for android",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 8.666666666666668
+        "position": 8.75
       },
       {
         "query": "best voice changer app for android",
@@ -207,10 +207,10 @@
       },
       {
         "query": "live voice changer",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 32.5
+        "position": 35
       },
       {
         "query": "live voice changer for android",
@@ -228,10 +228,10 @@
       },
       {
         "query": "lumiwall",
-        "impressions": 31,
+        "impressions": 33,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.225806451612904
+        "position": 10.272727272727273
       },
       {
         "query": "mobile voice changer",
@@ -368,10 +368,9 @@
       }
     ],
     "clicks": {
-      "last7Days": 12,
-      "last30Days": 26,
+      "last7Days": 15,
+      "last30Days": 30,
       "trend": [
-        0,
         0,
         0,
         0,
@@ -399,14 +398,14 @@
         2,
         4,
         1,
-        2
+        2,
+        4
       ]
     },
     "impressions": {
-      "last7Days": 377,
-      "last30Days": 780,
+      "last7Days": 351,
+      "last30Days": 825,
       "trend": [
-        7,
         9,
         10,
         3,
@@ -434,16 +433,11 @@
         57,
         79,
         55,
-        57
+        57,
+        52
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-05",
-        "clicks": 0,
-        "impressions": 7,
-        "position": 6.857142857142857
-      },
       {
         "date": "2026-11-06",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 2,
         "impressions": 57,
         "position": 15.596491228070175
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 4,
+        "impressions": 52,
+        "position": 11.25
       }
     ],
-    "avgPosition": 13.506410256410257,
-    "avgCTR": 0.03333333333333333,
+    "avgPosition": 13.42060606060606,
+    "avgCTR": 0.03636363636363636,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog.html",
@@ -653,7 +653,7 @@
       },
       {
         "url": "https://powerstarapps.com/products/thermometer-landing/hygrometer-app.html",
-        "impressions": 5,
+        "impressions": 4,
         "clicks": 0
       },
       {
@@ -687,7 +687,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-05T15:18:06.846Z"
+      "detectedAt": "2026-12-06T15:19:53.368Z"
     }
   ]
 }
