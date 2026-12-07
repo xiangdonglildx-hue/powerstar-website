@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:19:53.018Z",
+  "lastUpdated": "2026-12-07T18:32:44.955Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -17,11 +17,18 @@
     ],
     "topKeywords": [
       {
-        "query": "real time voice changer android",
-        "impressions": 5,
+        "query": "any other",
+        "impressions": 1,
         "clicks": 1,
-        "ctr": 0.2,
-        "position": 19.2
+        "ctr": 1,
+        "position": 4
+      },
+      {
+        "query": "real time voice changer android",
+        "impressions": 8,
+        "clicks": 1,
+        "ctr": 0.125,
+        "position": 18.625
       },
       {
         "query": "real time voice changer for gaming android",
@@ -130,10 +137,10 @@
       },
       {
         "query": "best voice changer for android",
-        "impressions": 4,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.25
+        "position": 10.333333333333334
       },
       {
         "query": "can i use a smartphone app to monitor indoor humidity accurately?",
@@ -199,6 +206,13 @@
         "position": 3
       },
       {
+        "query": "live",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 2
+      },
+      {
         "query": "live call voice changer",
         "impressions": 1,
         "clicks": 0,
@@ -221,17 +235,17 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 9.5
+        "position": 12.333333333333334
       },
       {
         "query": "lumiwall",
-        "impressions": 33,
+        "impressions": 38,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.272727272727273
+        "position": 10.052631578947368
       },
       {
         "query": "mobile voice changer",
@@ -256,17 +270,17 @@
       },
       {
         "query": "power stars app",
-        "impressions": 65,
+        "impressions": 71,
         "clicks": 0,
         "ctr": 0,
-        "position": 5.338461538461538
+        "position": 5.126760563380282
       },
       {
         "query": "power stars download",
-        "impressions": 10,
+        "impressions": 11,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.6
+        "position": 10.181818181818182
       },
       {
         "query": "powerstar",
@@ -291,10 +305,10 @@
       },
       {
         "query": "real time voice changer",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 35.5
+        "position": 35.4
       },
       {
         "query": "real time voice changer app",
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 40
-      },
-      {
-        "query": "star power app",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 9.6
-      },
-      {
-        "query": "starvoicemod",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 28
       }
     ],
     "clicks": {
-      "last7Days": 15,
-      "last30Days": 30,
+      "last7Days": 16,
+      "last30Days": 33,
       "trend": [
-        0,
         0,
         0,
         1,
@@ -399,14 +398,14 @@
         4,
         1,
         2,
-        4
+        4,
+        3
       ]
     },
     "impressions": {
-      "last7Days": 351,
-      "last30Days": 825,
+      "last7Days": 381,
+      "last30Days": 897,
       "trend": [
-        9,
         10,
         3,
         16,
@@ -434,16 +433,11 @@
         79,
         55,
         57,
-        52
+        52,
+        81
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-06",
-        "clicks": 0,
-        "impressions": 9,
-        "position": 8
-      },
       {
         "date": "2026-11-07",
         "clicks": 0,
@@ -611,16 +605,17 @@
         "clicks": 4,
         "impressions": 52,
         "position": 11.25
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 3,
+        "impressions": 81,
+        "position": 12.728395061728396
       }
     ],
-    "avgPosition": 13.42060606060606,
-    "avgCTR": 0.03636363636363636,
+    "avgPosition": 13.412486064659978,
+    "avgCTR": 0.03678929765886288,
     "coverageErrors": [
-      {
-        "url": "https://powerstarapps.com/blog.html",
-        "impressions": 8,
-        "clicks": 0
-      },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
         "impressions": 1,
@@ -628,12 +623,12 @@
       },
       {
         "url": "https://powerstarapps.com/faq.html",
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/help.html",
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0
       },
       {
@@ -643,22 +638,22 @@
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 8,
+        "impressions": 9,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/products/ai-photo.html",
-        "impressions": 3,
+        "impressions": 2,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/products/thermometer-landing/hygrometer-app.html",
-        "impressions": 4,
+        "impressions": 2,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 0
       }
     ]
@@ -687,7 +682,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-06T15:19:53.368Z"
+      "detectedAt": "2026-12-07T18:32:45.539Z"
     }
   ]
 }
