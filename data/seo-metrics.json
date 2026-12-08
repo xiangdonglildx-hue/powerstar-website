@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T21:19:43.642Z",
+  "lastUpdated": "2026-12-08T17:45:10.926Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -39,10 +39,10 @@
       },
       {
         "query": "4k resolution wallpaper android",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 0,
         "ctr": 0,
-        "position": 16.4
+        "position": 16.333333333333336
       },
       {
         "query": "4k wallpaper android",
@@ -171,6 +171,13 @@
         "position": 23
       },
       {
+        "query": "how to check humidity in room app",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 19
+      },
+      {
         "query": "how to set 4k wallpaper on android",
         "impressions": 3,
         "clicks": 0,
@@ -227,6 +234,13 @@
         "position": 35
       },
       {
+        "query": "live voice changer app",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 26
+      },
+      {
         "query": "live voice changer for android",
         "impressions": 5,
         "clicks": 0,
@@ -242,10 +256,10 @@
       },
       {
         "query": "lumiwall",
-        "impressions": 38,
+        "impressions": 41,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.052631578947368
+        "position": 10
       },
       {
         "query": "mobile voice changer",
@@ -253,6 +267,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 19
+      },
+      {
+        "query": "para android",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 3
       },
       {
         "query": "police wallpaper hd 4k for mobile",
@@ -270,17 +291,17 @@
       },
       {
         "query": "power stars app",
-        "impressions": 71,
+        "impressions": 76,
         "clicks": 0,
         "ctr": 0,
-        "position": 5.126760563380282
+        "position": 4.934210526315789
       },
       {
         "query": "power stars download",
-        "impressions": 11,
+        "impressions": 12,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.181818181818182
+        "position": 9.833333333333334
       },
       {
         "query": "powerstar",
@@ -340,38 +361,16 @@
       },
       {
         "query": "real-time voice changer",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 40.5
-      },
-      {
-        "query": "real-time voice changer android",
-        "impressions": 3,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7.333333333333333
-      },
-      {
-        "query": "real-time voice changer android for gaming",
-        "impressions": 3,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 24.666666666666668
-      },
-      {
-        "query": "room humidity app",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 40
+        "position": 43.2
       }
     ],
     "clicks": {
-      "last7Days": 16,
-      "last30Days": 33,
+      "last7Days": 15,
+      "last30Days": 34,
       "trend": [
-        0,
         0,
         1,
         1,
@@ -399,14 +398,14 @@
         1,
         2,
         4,
-        3
+        3,
+        1
       ]
     },
     "impressions": {
-      "last7Days": 381,
-      "last30Days": 897,
+      "last7Days": 384,
+      "last30Days": 947,
       "trend": [
-        10,
         3,
         16,
         14,
@@ -434,16 +433,11 @@
         55,
         57,
         52,
-        81
+        81,
+        60
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-07",
-        "clicks": 0,
-        "impressions": 10,
-        "position": 26.6
-      },
       {
         "date": "2026-11-08",
         "clicks": 0,
@@ -611,11 +605,22 @@
         "clicks": 3,
         "impressions": 81,
         "position": 12.728395061728396
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 1,
+        "impressions": 60,
+        "position": 18.65
       }
     ],
-    "avgPosition": 13.412486064659978,
-    "avgCTR": 0.03678929765886288,
+    "avgPosition": 13.60506863780359,
+    "avgCTR": 0.03590285110876452,
     "coverageErrors": [
+      {
+        "url": "https://powerstarapps.com/blog.html",
+        "impressions": 8,
+        "clicks": 0
+      },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
         "impressions": 1,
@@ -623,22 +628,22 @@
       },
       {
         "url": "https://powerstarapps.com/faq.html",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/help.html",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/ja/",
-        "impressions": 6,
+        "impressions": 4,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 9,
+        "impressions": 6,
         "clicks": 0
       },
       {
@@ -648,7 +653,12 @@
       },
       {
         "url": "https://powerstarapps.com/products/thermometer-landing/hygrometer-app.html",
-        "impressions": 2,
+        "impressions": 1,
+        "clicks": 0
+      },
+      {
+        "url": "https://powerstarapps.com/pt/",
+        "impressions": 9,
         "clicks": 0
       },
       {
@@ -682,7 +692,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-07T18:32:45.539Z"
+      "detectedAt": "2026-12-08T17:45:11.435Z"
     }
   ]
 }
