@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T17:45:10.926Z",
+  "lastUpdated": "2026-12-09T20:02:45.766Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -24,11 +24,18 @@
         "position": 4
       },
       {
-        "query": "real time voice changer android",
-        "impressions": 8,
+        "query": "live voice changer for gaming android",
+        "impressions": 5,
         "clicks": 1,
-        "ctr": 0.125,
-        "position": 18.625
+        "ctr": 0.2,
+        "position": 8.2
+      },
+      {
+        "query": "real time voice changer android",
+        "impressions": 10,
+        "clicks": 1,
+        "ctr": 0.1,
+        "position": 18.8
       },
       {
         "query": "real time voice changer for gaming android",
@@ -115,6 +122,13 @@
         "position": 8
       },
       {
+        "query": "app voice changer",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7
+      },
+      {
         "query": "best 4k wallpaper for android",
         "impressions": 4,
         "clicks": 0,
@@ -199,6 +213,13 @@
         "position": 11.5
       },
       {
+        "query": "is there a live voice changer for mobile",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 24
+      },
+      {
         "query": "istar voice changer",
         "impressions": 2,
         "clicks": 0,
@@ -248,18 +269,18 @@
         "position": 11.2
       },
       {
-        "query": "live voice changer for gaming android",
-        "impressions": 3,
+        "query": "lumiwall",
+        "impressions": 42,
         "clicks": 0,
         "ctr": 0,
-        "position": 12.333333333333334
+        "position": 9.785714285714286
       },
       {
-        "query": "lumiwall",
-        "impressions": 41,
+        "query": "mobile",
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 10
+        "position": 2
       },
       {
         "query": "mobile voice changer",
@@ -291,10 +312,10 @@
       },
       {
         "query": "power stars app",
-        "impressions": 76,
+        "impressions": 78,
         "clicks": 0,
         "ctr": 0,
-        "position": 4.934210526315789
+        "position": 4.871794871794872
       },
       {
         "query": "power stars download",
@@ -344,34 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 43
-      },
-      {
-        "query": "real time voice changers",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7
-      },
-      {
-        "query": "real-time call voice changer mod apk",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 83
-      },
-      {
-        "query": "real-time voice changer",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 43.2
       }
     ],
     "clicks": {
-      "last7Days": 15,
-      "last30Days": 34,
+      "last7Days": 12,
+      "last30Days": 35,
       "trend": [
-        0,
         1,
         1,
         0,
@@ -399,14 +398,14 @@
         2,
         4,
         3,
+        1,
         1
       ]
     },
     "impressions": {
-      "last7Days": 384,
-      "last30Days": 947,
+      "last7Days": 340,
+      "last30Days": 979,
       "trend": [
-        3,
         16,
         14,
         29,
@@ -434,16 +433,11 @@
         57,
         52,
         81,
-        60
+        60,
+        35
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-08",
-        "clicks": 0,
-        "impressions": 3,
-        "position": 15
-      },
       {
         "date": "2026-11-09",
         "clicks": 1,
@@ -611,10 +605,16 @@
         "clicks": 1,
         "impressions": 60,
         "position": 18.65
+      },
+      {
+        "date": "2026-12-07",
+        "clicks": 1,
+        "impressions": 35,
+        "position": 11.457142857142857
       }
     ],
-    "avgPosition": 13.60506863780359,
-    "avgCTR": 0.03590285110876452,
+    "avgPosition": 13.524004085801838,
+    "avgCTR": 0.03575076608784474,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog.html",
@@ -692,7 +692,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-08T17:45:11.435Z"
+      "detectedAt": "2026-12-09T20:02:46.379Z"
     }
   ]
 }
