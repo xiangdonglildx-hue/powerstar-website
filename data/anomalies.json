@@ -1,5 +1,5 @@
 {
-  "detectedAt": "2026-12-10T22:02:35.737Z",
+  "detectedAt": "2026-12-11T22:57:29.650Z",
   "totalAnomalies": 2,
   "anomalies": [
     {
@@ -9,16 +9,16 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-10T22:02:35.736Z"
+      "detectedAt": "2026-12-11T22:57:29.649Z"
     },
     {
       "type": "position_drop",
       "severity": "P2",
-      "metric": "topKeywords.app voice changer",
-      "change": 6.5,
+      "metric": "topKeywords.real time voice changer",
+      "change": 5.100000000000001,
       "threshold": 5,
-      "details": "1 keywords dropped >5 positions. Worst: \"app voice changer\" from 7.0 to 13.5",
-      "detectedAt": "2026-12-10T22:02:35.737Z"
+      "details": "1 keywords dropped >5 positions. Worst: \"real time voice changer\" from 35.4 to 40.5",
+      "detectedAt": "2026-12-11T22:57:29.650Z"
     }
   ],
   "thresholds": {
