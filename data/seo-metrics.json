@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:38:14.399Z",
+  "lastUpdated": "2026-12-13T20:59:36.033Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -16,6 +16,13 @@
       "https://powerstarapps.com/pt/products/microphone.html"
     ],
     "topKeywords": [
+      {
+        "query": "android",
+        "impressions": 3,
+        "clicks": 1,
+        "ctr": 0.3333333333333333,
+        "position": 3.6666666666666665
+      },
       {
         "query": "any other",
         "impressions": 1,
@@ -45,6 +52,13 @@
         "position": 1
       },
       {
+        "query": "real time voice changer mobile",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 15
+      },
+      {
         "query": "real-time voice changer android for gaming",
         "impressions": 4,
         "clicks": 1,
@@ -66,11 +80,18 @@
         "position": 15.666666666666666
       },
       {
-        "query": "4k wallpapers for android",
+        "query": "4k wallpaper for android",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 22
+        "position": 6
+      },
+      {
+        "query": "4k wallpapers for android",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 16
       },
       {
         "query": "ai voice changer real time",
@@ -78,13 +99,6 @@
         "clicks": 0,
         "ctr": 0,
         "position": 9.5
-      },
-      {
-        "query": "android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 5
       },
       {
         "query": "android voice changer",
@@ -102,10 +116,10 @@
       },
       {
         "query": "android wallpaper 4k",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 14
+        "position": 12.333333333333334
       },
       {
         "query": "android wallpapers 4k",
@@ -151,10 +165,10 @@
       },
       {
         "query": "best voice changer for android",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.333333333333334
+        "position": 8.25
       },
       {
         "query": "can i use a smartphone app to monitor indoor humidity accurately?",
@@ -192,6 +206,13 @@
         "position": 23
       },
       {
+        "query": "hindi",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 2
+      },
+      {
         "query": "how to check humidity in room app",
         "impressions": 1,
         "clicks": 0,
@@ -204,6 +225,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 9
+      },
+      {
+        "query": "ilova kerak",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1
       },
       {
         "query": "infinix hot 12 voice changer app",
@@ -246,6 +274,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 31
+      },
+      {
+        "query": "live thermometer app",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 22
       },
       {
         "query": "live voice changer",
@@ -304,6 +339,13 @@
         "position": 3
       },
       {
+        "query": "phone stars application",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7
+      },
+      {
         "query": "police wallpaper hd 4k for mobile",
         "impressions": 1,
         "clicks": 0,
@@ -319,59 +361,16 @@
       },
       {
         "query": "power stars app",
-        "impressions": 81,
+        "impressions": 80,
         "clicks": 0,
         "ctr": 0,
-        "position": 4.481481481481481
-      },
-      {
-        "query": "power stars download",
-        "impressions": 12,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 9.75
-      },
-      {
-        "query": "powerstar",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 11
-      },
-      {
-        "query": "powerstast",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 5
-      },
-      {
-        "query": "procesador star audio app",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 33
-      },
-      {
-        "query": "rai star voice changer app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 18
-      },
-      {
-        "query": "real time voice changer",
-        "impressions": 9,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 33.666666666666664
+        "position": 4.5125
       }
     ],
     "clicks": {
-      "last7Days": 14,
-      "last30Days": 42,
+      "last7Days": 18,
+      "last30Days": 48,
       "trend": [
-        1,
         0,
         0,
         2,
@@ -399,14 +398,14 @@
         1,
         0,
         3,
-        6
+        6,
+        7
       ]
     },
     "impressions": {
-      "last7Days": 340,
-      "last30Days": 1084,
+      "last7Days": 312,
+      "last30Days": 1129,
       "trend": [
-        8,
         16,
         16,
         13,
@@ -434,16 +433,11 @@
         35,
         36,
         52,
-        76
+        76,
+        53
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-12",
-        "clicks": 1,
-        "impressions": 8,
-        "position": 8
-      },
       {
         "date": "2026-11-13",
         "clicks": 0,
@@ -611,16 +605,17 @@
         "clicks": 6,
         "impressions": 76,
         "position": 7.934210526315789
+      },
+      {
+        "date": "2026-12-11",
+        "clicks": 7,
+        "impressions": 53,
+        "position": 9.30188679245283
       }
     ],
-    "avgPosition": 13.079335793357934,
-    "avgCTR": 0.03874538745387454,
+    "avgPosition": 12.937998228520815,
+    "avgCTR": 0.042515500442869794,
     "coverageErrors": [
-      {
-        "url": "https://powerstarapps.com/blog.html",
-        "impressions": 9,
-        "clicks": 0
-      },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
         "impressions": 1,
@@ -649,11 +644,6 @@
       {
         "url": "https://powerstarapps.com/products/ai-photo.html",
         "impressions": 2,
-        "clicks": 0
-      },
-      {
-        "url": "https://powerstarapps.com/pt/",
-        "impressions": 9,
         "clicks": 0
       },
       {
@@ -687,7 +677,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-12T21:38:14.997Z"
+      "detectedAt": "2026-12-13T20:59:36.502Z"
     }
   ]
 }
