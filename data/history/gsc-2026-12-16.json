@@ -1,8 +1,8 @@
 {
   "snapshotDate": "2026-12-16",
-  "collectedAt": "2026-12-16T01:59:31.991Z",
+  "collectedAt": "2026-12-16T16:46:59.485Z",
   "gsc": {
-    "indexedPages": 21,
+    "indexedPages": 19,
     "totalSubmitted": 74,
     "unindexedUrls": [
       "https://powerstarapps.com/es/products/thermometer.html",
@@ -17,6 +17,13 @@
       "https://powerstarapps.com/pt/products/microphone.html"
     ],
     "topKeywords": [
+      {
+        "query": "real time voice changer android",
+        "impressions": 16,
+        "clicks": 2,
+        "ctr": 0.125,
+        "position": 16.9375
+      },
       {
         "query": "android",
         "impressions": 3,
@@ -46,13 +53,6 @@
         "position": 1
       },
       {
-        "query": "real time voice changer android",
-        "impressions": 11,
-        "clicks": 1,
-        "ctr": 0.09090909090909091,
-        "position": 18.818181818181817
-      },
-      {
         "query": "real time voice changer for gaming android",
         "impressions": 1,
         "clicks": 1,
@@ -68,10 +68,17 @@
       },
       {
         "query": "real-time voice changer android for gaming",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 1,
-        "ctr": 0.2,
-        "position": 18.4
+        "ctr": 0.16666666666666666,
+        "position": 17.166666666666668
+      },
+      {
+        "query": "4k android wallpaper",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 11
       },
       {
         "query": "4k resolution wallpaper android",
@@ -93,6 +100,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 7.5
+      },
+      {
+        "query": "4k wallpaper meaning",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9
       },
       {
         "query": "4k wallpapers for android",
@@ -221,6 +235,13 @@
         "position": 27
       },
       {
+        "query": "es seguro",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 1
+      },
+      {
         "query": "good voice changer apps",
         "impressions": 1,
         "clicks": 0,
@@ -305,6 +326,13 @@
         "position": 31
       },
       {
+        "query": "live call voice changer for android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 18
+      },
+      {
         "query": "live thermometer app",
         "impressions": 1,
         "clicks": 0,
@@ -327,10 +355,10 @@
       },
       {
         "query": "live voice changer app",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 26
+        "position": 30.5
       },
       {
         "query": "live voice changer for android",
@@ -338,39 +366,11 @@
         "clicks": 0,
         "ctr": 0,
         "position": 11.2
-      },
-      {
-        "query": "lumi wallpaper",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 11
-      },
-      {
-        "query": "lumiwall",
-        "impressions": 42,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 10.238095238095237
-      },
-      {
-        "query": "mobile",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "query": "mobile voice changer",
-        "impressions": 3,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 17.333333333333332
       }
     ],
     "clicks": {
-      "last7Days": 26,
-      "last30Days": 56,
+      "last7Days": 29,
+      "last30Days": 59,
       "trend": [
         0,
         0,
@@ -399,12 +399,13 @@
         6,
         7,
         4,
-        6
+        6,
+        3
       ]
     },
     "impressions": {
-      "last7Days": 286,
-      "last30Days": 1189,
+      "last7Days": 329,
+      "last30Days": 1232,
       "trend": [
         16,
         19,
@@ -433,7 +434,8 @@
         76,
         53,
         40,
-        65
+        65,
+        43
       ]
     },
     "dailyTrend": [
@@ -604,10 +606,16 @@
         "clicks": 6,
         "impressions": 65,
         "position": 10.63076923076923
+      },
+      {
+        "date": "2026-12-14",
+        "clicks": 3,
+        "impressions": 43,
+        "position": 11.813953488372093
       }
     ],
-    "avgPosition": 12.78721614802355,
-    "avgCTR": 0.04709840201850295,
+    "avgPosition": 12.753246753246753,
+    "avgCTR": 0.04788961038961039,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog.html",
@@ -616,7 +624,7 @@
       },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0
       },
       {
@@ -636,7 +644,7 @@
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 6,
+        "impressions": 7,
         "clicks": 0
       },
       {
