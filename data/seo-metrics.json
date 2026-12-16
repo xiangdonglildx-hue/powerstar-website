@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T04:23:50.646Z",
+  "lastUpdated": "2026-12-16T01:59:31.990Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -38,11 +38,18 @@
         "position": 6.428571428571429
       },
       {
-        "query": "real time voice changer android",
-        "impressions": 10,
+        "query": "more apps",
+        "impressions": 1,
         "clicks": 1,
-        "ctr": 0.1,
-        "position": 18.8
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "query": "real time voice changer android",
+        "impressions": 11,
+        "clicks": 1,
+        "ctr": 0.09090909090909091,
+        "position": 18.818181818181817
       },
       {
         "query": "real time voice changer for gaming android",
@@ -81,10 +88,10 @@
       },
       {
         "query": "4k wallpaper for android",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 6
+        "position": 7.5
       },
       {
         "query": "4k wallpapers for android",
@@ -127,6 +134,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 8
+      },
+      {
+        "query": "apa nama apk nya",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7
       },
       {
         "query": "app voice changer",
@@ -304,6 +318,13 @@
         "position": 35
       },
       {
+        "query": "live voice changer android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 18
+      },
+      {
         "query": "live voice changer app",
         "impressions": 1,
         "clicks": 0,
@@ -326,10 +347,10 @@
       },
       {
         "query": "lumiwall",
-        "impressions": 43,
+        "impressions": 42,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.209302325581396
+        "position": 10.238095238095237
       },
       {
         "query": "mobile",
@@ -340,38 +361,16 @@
       },
       {
         "query": "mobile voice changer",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 14.5
-      },
-      {
-        "query": "no",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "query": "para android",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
-      },
-      {
-        "query": "phone stars application",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7
+        "position": 17.333333333333332
       }
     ],
     "clicks": {
-      "last7Days": 20,
-      "last30Days": 52,
+      "last7Days": 26,
+      "last30Days": 56,
       "trend": [
-        2,
         0,
         0,
         0,
@@ -398,14 +397,14 @@
         3,
         6,
         7,
-        4
+        4,
+        6
       ]
     },
     "impressions": {
-      "last7Days": 257,
-      "last30Days": 1137,
+      "last7Days": 286,
+      "last30Days": 1189,
       "trend": [
-        13,
         16,
         19,
         11,
@@ -432,16 +431,11 @@
         52,
         76,
         53,
-        40
+        40,
+        65
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-15",
-        "clicks": 2,
-        "impressions": 13,
-        "position": 10.23076923076923
-      },
       {
         "date": "2026-11-16",
         "clicks": 0,
@@ -603,11 +597,22 @@
         "clicks": 4,
         "impressions": 40,
         "position": 8.5
+      },
+      {
+        "date": "2026-12-13",
+        "clicks": 6,
+        "impressions": 65,
+        "position": 10.63076923076923
       }
     ],
-    "avgPosition": 12.88126649076517,
-    "avgCTR": 0.04573438874230431,
+    "avgPosition": 12.78721614802355,
+    "avgCTR": 0.04709840201850295,
     "coverageErrors": [
+      {
+        "url": "https://powerstarapps.com/blog.html",
+        "impressions": 9,
+        "clicks": 0
+      },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
         "impressions": 1,
@@ -630,7 +635,7 @@
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 4,
+        "impressions": 6,
         "clicks": 0
       },
       {
@@ -640,7 +645,7 @@
       },
       {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
-        "impressions": 6,
+        "impressions": 7,
         "clicks": 0
       }
     ]
@@ -669,7 +674,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-15T00:37:05.517Z"
+      "detectedAt": "2026-12-16T01:59:32.363Z"
     }
   ]
 }
