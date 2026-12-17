@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T16:46:59.483Z",
+  "lastUpdated": "2026-12-17T12:27:24.578Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -143,11 +143,18 @@
         "position": 12.333333333333334
       },
       {
-        "query": "android wallpapers 4k",
+        "query": "android wallpaper resolution",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 8
+        "position": 10
+      },
+      {
+        "query": "android wallpapers 4k",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 9
       },
       {
         "query": "apa nama apk nya",
@@ -179,10 +186,10 @@
       },
       {
         "query": "best voice changer app for android",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.5
+        "position": 16.333333333333336
       },
       {
         "query": "best voice changer app for free fire",
@@ -241,6 +248,13 @@
         "position": 1
       },
       {
+        "query": "free fire voice app",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6
+      },
+      {
         "query": "good voice changer apps",
         "impressions": 1,
         "clicks": 0,
@@ -262,11 +276,18 @@
         "position": 19
       },
       {
-        "query": "how to set 4k wallpaper on android",
-        "impressions": 3,
+        "query": "how to get a voice changer on mobile",
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 9
+        "position": 6
+      },
+      {
+        "query": "how to set 4k wallpaper on android",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8
       },
       {
         "query": "i have oppo a12",
@@ -295,6 +316,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 24
+      },
+      {
+        "query": "is there a real time voice changer for android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 15
       },
       {
         "query": "istar voice changer",
@@ -337,41 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 22
-      },
-      {
-        "query": "live voice changer",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 35
-      },
-      {
-        "query": "live voice changer android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 18
-      },
-      {
-        "query": "live voice changer app",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 30.5
-      },
-      {
-        "query": "live voice changer for android",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 11.2
       }
     ],
     "clicks": {
       "last7Days": 29,
-      "last30Days": 59,
+      "last30Days": 62,
       "trend": [
-        0,
         0,
         0,
         0,
@@ -399,14 +398,14 @@
         7,
         4,
         6,
+        3,
         3
       ]
     },
     "impressions": {
-      "last7Days": 329,
-      "last30Days": 1232,
+      "last7Days": 338,
+      "last30Days": 1277,
       "trend": [
-        16,
         19,
         11,
         14,
@@ -434,16 +433,11 @@
         53,
         40,
         65,
-        43
+        43,
+        61
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-16",
-        "clicks": 0,
-        "impressions": 16,
-        "position": 24.1875
-      },
       {
         "date": "2026-11-17",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 3,
         "impressions": 43,
         "position": 11.813953488372093
+      },
+      {
+        "date": "2026-12-15",
+        "clicks": 3,
+        "impressions": 61,
+        "position": 8.131147540983607
       }
     ],
-    "avgPosition": 12.753246753246753,
-    "avgCTR": 0.04788961038961039,
+    "avgPosition": 12.389193422083007,
+    "avgCTR": 0.0485512920908379,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog.html",
@@ -653,7 +653,7 @@
       },
       {
         "url": "https://powerstarapps.com/pt/products/voice-changer.html",
-        "impressions": 7,
+        "impressions": 9,
         "clicks": 0
       }
     ]
@@ -682,7 +682,16 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-16T16:47:00.037Z"
+      "detectedAt": "2026-12-17T12:27:25.135Z"
+    },
+    {
+      "type": "position_drop",
+      "severity": "P2",
+      "metric": "topKeywords.best voice changer app for android",
+      "change": 5.833333333333336,
+      "threshold": 5,
+      "details": "1 keywords dropped >5 positions. Worst: \"best voice changer app for android\" from 10.5 to 16.3",
+      "detectedAt": "2026-12-17T12:27:25.135Z"
     }
   ]
 }
