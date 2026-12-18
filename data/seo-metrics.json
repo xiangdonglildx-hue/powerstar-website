@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:27:24.578Z",
+  "lastUpdated": "2026-12-18T12:04:04.850Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 16,
+        "impressions": 20,
         "clicks": 2,
-        "ctr": 0.125,
-        "position": 16.9375
+        "ctr": 0.1,
+        "position": 16.95
       },
       {
         "query": "android",
@@ -39,10 +39,10 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 7,
+        "impressions": 9,
         "clicks": 1,
-        "ctr": 0.14285714285714285,
-        "position": 6.428571428571429
+        "ctr": 0.1111111111111111,
+        "position": 6.666666666666667
       },
       {
         "query": "more apps",
@@ -50,6 +50,13 @@
         "clicks": 1,
         "ctr": 1,
         "position": 1
+      },
+      {
+        "query": "power star",
+        "impressions": 5,
+        "clicks": 1,
+        "ctr": 0.2,
+        "position": 7.6
       },
       {
         "query": "real time voice changer for gaming android",
@@ -71,6 +78,13 @@
         "clicks": 1,
         "ctr": 0.16666666666666666,
         "position": 17.166666666666668
+      },
+      {
+        "query": "на телефон",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "query": "4k android wallpaper",
@@ -192,6 +206,13 @@
         "position": 16.333333333333336
       },
       {
+        "query": "best voice changer app for android during call",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 35
+      },
+      {
         "query": "best voice changer app for free fire",
         "impressions": 1,
         "clicks": 0,
@@ -297,6 +318,13 @@
         "position": 3
       },
       {
+        "query": "i need real time",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4
+      },
+      {
         "query": "ilova kerak",
         "impressions": 1,
         "clicks": 0,
@@ -319,10 +347,10 @@
       },
       {
         "query": "is there a real time voice changer for android",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 15
+        "position": 8
       },
       {
         "query": "istar voice changer",
@@ -337,41 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 3
-      },
-      {
-        "query": "live",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 2
-      },
-      {
-        "query": "live call voice changer",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 31
-      },
-      {
-        "query": "live call voice changer for android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 18
-      },
-      {
-        "query": "live thermometer app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 22
       }
     ],
     "clicks": {
-      "last7Days": 29,
-      "last30Days": 62,
+      "last7Days": 28,
+      "last30Days": 67,
       "trend": [
-        0,
         0,
         0,
         0,
@@ -399,14 +398,14 @@
         4,
         6,
         3,
-        3
+        3,
+        5
       ]
     },
     "impressions": {
-      "last7Days": 338,
-      "last30Days": 1277,
+      "last7Days": 357,
+      "last30Days": 1353,
       "trend": [
-        19,
         11,
         14,
         10,
@@ -434,16 +433,11 @@
         40,
         65,
         43,
-        61
+        61,
+        95
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-17",
-        "clicks": 0,
-        "impressions": 19,
-        "position": 11.736842105263158
-      },
       {
         "date": "2026-11-18",
         "clicks": 0,
@@ -611,16 +605,17 @@
         "clicks": 3,
         "impressions": 61,
         "position": 8.131147540983607
+      },
+      {
+        "date": "2026-12-16",
+        "clicks": 5,
+        "impressions": 95,
+        "position": 9.157894736842104
       }
     ],
-    "avgPosition": 12.389193422083007,
-    "avgCTR": 0.0485512920908379,
+    "avgPosition": 12.171470805617147,
+    "avgCTR": 0.04951958610495196,
     "coverageErrors": [
-      {
-        "url": "https://powerstarapps.com/blog.html",
-        "impressions": 9,
-        "clicks": 0
-      },
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
         "impressions": 2,
@@ -650,11 +645,6 @@
         "url": "https://powerstarapps.com/products/ai-photo.html",
         "impressions": 2,
         "clicks": 0
-      },
-      {
-        "url": "https://powerstarapps.com/pt/products/voice-changer.html",
-        "impressions": 9,
-        "clicks": 0
       }
     ]
   },
@@ -682,16 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-17T12:27:25.135Z"
-    },
-    {
-      "type": "position_drop",
-      "severity": "P2",
-      "metric": "topKeywords.best voice changer app for android",
-      "change": 5.833333333333336,
-      "threshold": 5,
-      "details": "1 keywords dropped >5 positions. Worst: \"best voice changer app for android\" from 10.5 to 16.3",
-      "detectedAt": "2026-12-17T12:27:25.135Z"
+      "detectedAt": "2026-12-18T12:04:05.382Z"
     }
   ]
 }
