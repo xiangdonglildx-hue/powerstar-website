@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:04:04.850Z",
+  "lastUpdated": "2026-12-19T11:34:29.927Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 20,
-        "clicks": 2,
-        "ctr": 0.1,
-        "position": 16.95
+        "impressions": 24,
+        "clicks": 3,
+        "ctr": 0.125,
+        "position": 16.958333333333336
       },
       {
         "query": "android",
@@ -39,10 +39,10 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 9,
+        "impressions": 10,
         "clicks": 1,
-        "ctr": 0.1111111111111111,
-        "position": 6.666666666666667
+        "ctr": 0.1,
+        "position": 7
       },
       {
         "query": "more apps",
@@ -269,6 +269,13 @@
         "position": 1
       },
       {
+        "query": "for android?",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4
+      },
+      {
         "query": "free fire voice app",
         "impressions": 1,
         "clicks": 0,
@@ -277,6 +284,13 @@
       },
       {
         "query": "good voice changer apps",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 23
+      },
+      {
+        "query": "good voice changer for mobile",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0,
@@ -305,10 +319,10 @@
       },
       {
         "query": "how to set 4k wallpaper on android",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 8
+        "position": 8.2
       },
       {
         "query": "i have oppo a12",
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 8
-      },
-      {
-        "query": "istar voice changer",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 26.5
-      },
-      {
-        "query": "koi aur app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
       }
     ],
     "clicks": {
-      "last7Days": 28,
-      "last30Days": 67,
+      "last7Days": 30,
+      "last30Days": 76,
       "trend": [
-        0,
         0,
         0,
         1,
@@ -399,14 +398,14 @@
         6,
         3,
         3,
-        5
+        5,
+        9
       ]
     },
     "impressions": {
-      "last7Days": 357,
-      "last30Days": 1353,
+      "last7Days": 392,
+      "last30Days": 1430,
       "trend": [
-        11,
         14,
         10,
         26,
@@ -434,16 +433,11 @@
         65,
         43,
         61,
-        95
+        95,
+        88
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-18",
-        "clicks": 0,
-        "impressions": 11,
-        "position": 4.363636363636363
-      },
       {
         "date": "2026-11-19",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 5,
         "impressions": 95,
         "position": 9.157894736842104
+      },
+      {
+        "date": "2026-12-17",
+        "clicks": 9,
+        "impressions": 88,
+        "position": 7.840909090909091
       }
     ],
-    "avgPosition": 12.171470805617147,
-    "avgCTR": 0.04951958610495196,
+    "avgPosition": 11.965034965034965,
+    "avgCTR": 0.05314685314685315,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -633,12 +633,12 @@
       },
       {
         "url": "https://powerstarapps.com/ja/",
-        "impressions": 3,
+        "impressions": 2,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 7,
+        "impressions": 8,
         "clicks": 0
       },
       {
@@ -672,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-18T12:04:05.382Z"
+      "detectedAt": "2026-12-19T11:34:30.274Z"
     }
   ]
 }
