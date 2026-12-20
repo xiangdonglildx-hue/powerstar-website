@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:34:29.927Z",
+  "lastUpdated": "2026-12-20T11:43:45.875Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 24,
+        "impressions": 25,
         "clicks": 3,
-        "ctr": 0.125,
-        "position": 16.958333333333336
+        "ctr": 0.12,
+        "position": 17
       },
       {
         "query": "android",
@@ -39,10 +39,10 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 10,
+        "impressions": 11,
         "clicks": 1,
-        "ctr": 0.1,
-        "position": 7
+        "ctr": 0.09090909090909091,
+        "position": 7.545454545454546
       },
       {
         "query": "more apps",
@@ -221,10 +221,10 @@
       },
       {
         "query": "best voice changer for android",
-        "impressions": 4,
+        "impressions": 5,
         "clicks": 0,
         "ctr": 0,
-        "position": 8.25
+        "position": 10.6
       },
       {
         "query": "can i use a smartphone app to monitor indoor humidity accurately?",
@@ -283,6 +283,13 @@
         "position": 6
       },
       {
+        "query": "free voice changer app for android",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 11
+      },
+      {
         "query": "good voice changer apps",
         "impressions": 1,
         "clicks": 0,
@@ -295,6 +302,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 23
+      },
+      {
+        "query": "green breath filter app",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 7.333333333333333
       },
       {
         "query": "hindi",
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 11.5
-      },
-      {
-        "query": "is there a live voice changer for mobile",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 24
-      },
-      {
-        "query": "is there a real time voice changer for android",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 8
       }
     ],
     "clicks": {
-      "last7Days": 30,
-      "last30Days": 76,
+      "last7Days": 31,
+      "last30Days": 81,
       "trend": [
-        0,
         0,
         1,
         0,
@@ -399,14 +398,14 @@
         3,
         3,
         5,
-        9
+        9,
+        5
       ]
     },
     "impressions": {
-      "last7Days": 392,
-      "last30Days": 1430,
+      "last7Days": 430,
+      "last30Days": 1494,
       "trend": [
-        14,
         10,
         26,
         20,
@@ -434,16 +433,11 @@
         43,
         61,
         95,
-        88
+        88,
+        78
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-19",
-        "clicks": 0,
-        "impressions": 14,
-        "position": 9.071428571428571
-      },
       {
         "date": "2026-11-20",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 9,
         "impressions": 88,
         "position": 7.840909090909091
+      },
+      {
+        "date": "2026-12-18",
+        "clicks": 5,
+        "impressions": 78,
+        "position": 9.85897435897436
       }
     ],
-    "avgPosition": 11.965034965034965,
-    "avgCTR": 0.05314685314685315,
+    "avgPosition": 11.882195448460509,
+    "avgCTR": 0.05421686746987952,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -623,22 +623,17 @@
       },
       {
         "url": "https://powerstarapps.com/faq.html",
-        "impressions": 5,
+        "impressions": 4,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/help.html",
-        "impressions": 5,
+        "impressions": 4,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/ja/",
         "impressions": 2,
-        "clicks": 0
-      },
-      {
-        "url": "https://powerstarapps.com/privacy.html",
-        "impressions": 8,
         "clicks": 0
       },
       {
@@ -672,7 +667,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-19T11:34:30.274Z"
+      "detectedAt": "2026-12-20T11:43:46.425Z"
     }
   ]
 }
