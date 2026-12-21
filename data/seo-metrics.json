@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:43:45.875Z",
+  "lastUpdated": "2026-12-21T14:19:56.684Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -123,10 +123,10 @@
       },
       {
         "query": "4k wallpapers for android",
-        "impressions": 2,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 16
+        "position": 10
       },
       {
         "query": "ai voice changer real time",
@@ -151,10 +151,10 @@
       },
       {
         "query": "android wallpaper 4k",
-        "impressions": 3,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 12.333333333333334
+        "position": 7.5
       },
       {
         "query": "android wallpaper resolution",
@@ -179,10 +179,17 @@
       },
       {
         "query": "app voice changer",
-        "impressions": 2,
+        "impressions": 6,
         "clicks": 0,
         "ctr": 0,
-        "position": 13.5
+        "position": 8.833333333333332
+      },
+      {
+        "query": "başka",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 2
       },
       {
         "query": "best 4k wallpaper for android",
@@ -232,6 +239,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 44
+      },
+      {
+        "query": "can u get a voice changer on mobile",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 11
       },
       {
         "query": "can you get a voice changer on mobile",
@@ -290,6 +304,13 @@
         "position": 11
       },
       {
+        "query": "free wale",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4
+      },
+      {
         "query": "good voice changer apps",
         "impressions": 1,
         "clicks": 0,
@@ -344,34 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 3
-      },
-      {
-        "query": "i need real time",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "query": "ilova kerak",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 1
-      },
-      {
-        "query": "infinix hot 12 voice changer app",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 11.5
       }
     ],
     "clicks": {
-      "last7Days": 31,
-      "last30Days": 81,
+      "last7Days": 30,
+      "last30Days": 86,
       "trend": [
-        0,
         1,
         0,
         1,
@@ -399,14 +398,14 @@
         3,
         5,
         9,
+        5,
         5
       ]
     },
     "impressions": {
-      "last7Days": 430,
-      "last30Days": 1494,
+      "last7Days": 483,
+      "last30Days": 1602,
       "trend": [
-        10,
         26,
         20,
         18,
@@ -434,16 +433,11 @@
         61,
         95,
         88,
-        78
+        78,
+        118
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-20",
-        "clicks": 0,
-        "impressions": 10,
-        "position": 8.6
-      },
       {
         "date": "2026-11-21",
         "clicks": 1,
@@ -611,14 +605,20 @@
         "clicks": 5,
         "impressions": 78,
         "position": 9.85897435897436
+      },
+      {
+        "date": "2026-12-19",
+        "clicks": 5,
+        "impressions": 118,
+        "position": 8.779661016949152
       }
     ],
-    "avgPosition": 11.882195448460509,
-    "avgCTR": 0.05421686746987952,
+    "avgPosition": 11.674157303370787,
+    "avgCTR": 0.05368289637952559,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0
       },
       {
@@ -633,12 +633,17 @@
       },
       {
         "url": "https://powerstarapps.com/ja/",
-        "impressions": 2,
+        "impressions": 3,
+        "clicks": 0
+      },
+      {
+        "url": "https://powerstarapps.com/products/ai-photo-landing/for-influencers.html",
+        "impressions": 1,
         "clicks": 0
       },
       {
         "url": "https://powerstarapps.com/products/ai-photo.html",
-        "impressions": 2,
+        "impressions": 3,
         "clicks": 0
       }
     ]
@@ -667,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-20T11:43:46.425Z"
+      "detectedAt": "2026-12-21T14:19:57.244Z"
     }
   ]
 }
