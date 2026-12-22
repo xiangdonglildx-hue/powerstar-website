@@ -1,6 +1,6 @@
 {
-  "detectedAt": "2026-12-21T14:19:57.245Z",
-  "totalAnomalies": 1,
+  "detectedAt": "2026-12-22T13:34:33.273Z",
+  "totalAnomalies": 2,
   "anomalies": [
     {
       "type": "indexing_drop",
@@ -9,7 +9,16 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-21T14:19:57.244Z"
+      "detectedAt": "2026-12-22T13:34:33.273Z"
+    },
+    {
+      "type": "position_drop",
+      "severity": "P2",
+      "metric": "topKeywords.power star",
+      "change": 9.066666666666665,
+      "threshold": 5,
+      "details": "1 keywords dropped >5 positions. Worst: \"power star\" from 7.6 to 16.7",
+      "detectedAt": "2026-12-22T13:34:33.273Z"
     }
   ],
   "thresholds": {

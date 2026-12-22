@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T17:31:59.393Z",
+  "lastUpdated": "2026-12-22T13:34:32.897Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 25,
+        "impressions": 29,
         "clicks": 3,
-        "ctr": 0.12,
-        "position": 17
+        "ctr": 0.10344827586206896,
+        "position": 15.793103448275861
       },
       {
         "query": "android",
@@ -53,10 +53,10 @@
       },
       {
         "query": "power star",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 1,
-        "ctr": 0.2,
-        "position": 7.6
+        "ctr": 0.16666666666666666,
+        "position": 16.666666666666664
       },
       {
         "query": "real time voice changer for gaming android",
@@ -85,6 +85,13 @@
         "clicks": 1,
         "ctr": 1,
         "position": 1
+      },
+      {
+        "query": "على الهاتف",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 3
       },
       {
         "query": "4k android wallpaper",
@@ -151,10 +158,10 @@
       },
       {
         "query": "android wallpaper 4k",
-        "impressions": 2,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 7.5
+        "position": 9
       },
       {
         "query": "android wallpaper resolution",
@@ -354,24 +361,16 @@
       },
       {
         "query": "how to set 4k wallpaper on android",
-        "impressions": 5,
+        "impressions": 3,
         "clicks": 0,
         "ctr": 0,
-        "position": 8.2
-      },
-      {
-        "query": "i have oppo a12",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 3
+        "position": 7.666666666666667
       }
     ],
     "clicks": {
-      "last7Days": 30,
-      "last30Days": 86,
+      "last7Days": 34,
+      "last30Days": 92,
       "trend": [
-        1,
         0,
         1,
         0,
@@ -399,14 +398,14 @@
         5,
         9,
         5,
-        5
+        5,
+        7
       ]
     },
     "impressions": {
-      "last7Days": 483,
-      "last30Days": 1602,
+      "last7Days": 509,
+      "last30Days": 1645,
       "trend": [
-        26,
         20,
         18,
         13,
@@ -434,16 +433,11 @@
         95,
         88,
         78,
-        118
+        118,
+        69
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-21",
-        "clicks": 1,
-        "impressions": 26,
-        "position": 7.846153846153846
-      },
       {
         "date": "2026-11-22",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 5,
         "impressions": 118,
         "position": 8.779661016949152
+      },
+      {
+        "date": "2026-12-20",
+        "clicks": 7,
+        "impressions": 69,
+        "position": 7.956521739130435
       }
     ],
-    "avgPosition": 11.674157303370787,
-    "avgCTR": 0.05368289637952559,
+    "avgPosition": 11.578723404255319,
+    "avgCTR": 0.05592705167173252,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,16 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-21T14:19:57.244Z"
+      "detectedAt": "2026-12-22T13:34:33.273Z"
+    },
+    {
+      "type": "position_drop",
+      "severity": "P2",
+      "metric": "topKeywords.power star",
+      "change": 9.066666666666665,
+      "threshold": 5,
+      "details": "1 keywords dropped >5 positions. Worst: \"power star\" from 7.6 to 16.7",
+      "detectedAt": "2026-12-22T13:34:33.273Z"
     }
   ]
 }
