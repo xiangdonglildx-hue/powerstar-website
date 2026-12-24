@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T13:11:27.043Z",
+  "lastUpdated": "2026-12-24T13:19:36.252Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 33,
-        "clicks": 3,
-        "ctr": 0.09090909090909091,
-        "position": 16.060606060606062
+        "impressions": 34,
+        "clicks": 4,
+        "ctr": 0.11764705882352941,
+        "position": 15.617647058823529
       },
       {
         "query": "android",
@@ -143,6 +143,13 @@
         "position": 9.5
       },
       {
+        "query": "android real time voice changer",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 18
+      },
+      {
         "query": "android voice changer",
         "impressions": 1,
         "clicks": 0,
@@ -183,6 +190,20 @@
         "clicks": 0,
         "ctr": 0,
         "position": 7
+      },
+      {
+        "query": "apk nya",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "query": "app to change your voice",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 47
       },
       {
         "query": "app voice changer",
@@ -344,34 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 2
-      },
-      {
-        "query": "how to check humidity in room app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 19
-      },
-      {
-        "query": "how to get a voice changer on mobile",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "query": "how to set 4k wallpaper on android",
-        "impressions": 4,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7.75
       }
     ],
     "clicks": {
       "last7Days": 37,
-      "last30Days": 98,
+      "last30Days": 102,
       "trend": [
-        1,
         0,
         0,
         2,
@@ -399,14 +398,14 @@
         5,
         5,
         7,
-        6
+        6,
+        5
       ]
     },
     "impressions": {
-      "last7Days": 512,
-      "last30Days": 1689,
+      "last7Days": 492,
+      "last30Days": 1746,
       "trend": [
-        18,
         13,
         26,
         38,
@@ -434,16 +433,11 @@
         78,
         118,
         69,
-        64
+        64,
+        75
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-23",
-        "clicks": 1,
-        "impressions": 18,
-        "position": 13.444444444444445
-      },
       {
         "date": "2026-11-24",
         "clicks": 0,
@@ -611,10 +605,16 @@
         "clicks": 6,
         "impressions": 64,
         "position": 7.921875
+      },
+      {
+        "date": "2026-12-22",
+        "clicks": 5,
+        "impressions": 75,
+        "position": 7.133333333333334
       }
     ],
-    "avgPosition": 11.498519834221433,
-    "avgCTR": 0.05802249851983422,
+    "avgPosition": 11.290950744558993,
+    "avgCTR": 0.058419243986254296,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-23T13:11:27.646Z"
+      "detectedAt": "2026-12-24T13:19:36.692Z"
     }
   ]
 }
