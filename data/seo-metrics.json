@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:08:12.909Z",
+  "lastUpdated": "2026-12-26T12:31:54.827Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 36,
+        "impressions": 41,
         "clicks": 4,
-        "ctr": 0.1111111111111111,
-        "position": 15.472222222222221
+        "ctr": 0.0975609756097561,
+        "position": 15.024390243902438
       },
       {
         "query": "android",
@@ -57,6 +57,13 @@
         "clicks": 1,
         "ctr": 0.16666666666666666,
         "position": 16.666666666666664
+      },
+      {
+        "query": "real time voice changer android free",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 29
       },
       {
         "query": "real time voice changer for gaming android",
@@ -179,10 +186,10 @@
       },
       {
         "query": "android wallpapers 4k",
-        "impressions": 2,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 9
+        "position": 10
       },
       {
         "query": "apa nama apk nya",
@@ -304,6 +311,13 @@
         "position": 44
       },
       {
+        "query": "changer mobile",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 21
+      },
+      {
         "query": "deep voice changer app",
         "impressions": 1,
         "clicks": 0,
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 2
-      },
-      {
-        "query": "good voice changer apps",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 23
-      },
-      {
-        "query": "good voice changer for mobile",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 23
       }
     ],
     "clicks": {
-      "last7Days": 33,
-      "last30Days": 107,
+      "last7Days": 32,
+      "last30Days": 111,
       "trend": [
-        0,
         2,
         5,
         1,
@@ -399,14 +398,14 @@
         7,
         6,
         5,
-        5
+        5,
+        4
       ]
     },
     "impressions": {
-      "last7Days": 466,
-      "last30Days": 1795,
+      "last7Days": 440,
+      "last30Days": 1821,
       "trend": [
-        26,
         38,
         51,
         78,
@@ -434,16 +433,11 @@
         69,
         64,
         75,
-        62
+        62,
+        52
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-25",
-        "clicks": 0,
-        "impressions": 26,
-        "position": 6.769230769230769
-      },
       {
         "date": "2026-11-26",
         "clicks": 2,
@@ -611,10 +605,16 @@
         "clicks": 5,
         "impressions": 62,
         "position": 6.758064516129032
+      },
+      {
+        "date": "2026-12-24",
+        "clicks": 4,
+        "impressions": 52,
+        "position": 10.346153846153847
       }
     ],
-    "avgPosition": 11.118105849582173,
-    "avgCTR": 0.0596100278551532,
+    "avgPosition": 11.158154859967052,
+    "avgCTR": 0.060955518945634266,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-25T13:08:13.398Z"
+      "detectedAt": "2026-12-26T12:31:55.220Z"
     }
   ]
 }
