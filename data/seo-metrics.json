@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:31:54.827Z",
+  "lastUpdated": "2026-12-27T12:45:39.961Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -36,6 +36,13 @@
         "clicks": 1,
         "ctr": 1,
         "position": 4
+      },
+      {
+        "query": "for mobiles",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 3
       },
       {
         "query": "live voice changer for gaming android",
@@ -88,6 +95,13 @@
       },
       {
         "query": "на телефон",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 1
+      },
+      {
+        "query": "رشح تطبيق",
         "impressions": 1,
         "clicks": 1,
         "ctr": 1,
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 11
-      },
-      {
-        "query": "free wale",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "query": "give me a link to the app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 2
       }
     ],
     "clicks": {
-      "last7Days": 32,
-      "last30Days": 111,
+      "last7Days": 31,
+      "last30Days": 113,
       "trend": [
-        2,
         5,
         1,
         2,
@@ -399,14 +398,14 @@
         6,
         5,
         5,
+        4,
         4
       ]
     },
     "impressions": {
-      "last7Days": 440,
-      "last30Days": 1821,
+      "last7Days": 379,
+      "last30Days": 1840,
       "trend": [
-        38,
         51,
         78,
         51,
@@ -434,16 +433,11 @@
         64,
         75,
         62,
-        52
+        52,
+        57
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-26",
-        "clicks": 2,
-        "impressions": 38,
-        "position": 17.92105263157895
-      },
       {
         "date": "2026-11-27",
         "clicks": 5,
@@ -611,10 +605,16 @@
         "clicks": 4,
         "impressions": 52,
         "position": 10.346153846153847
+      },
+      {
+        "date": "2026-12-25",
+        "clicks": 4,
+        "impressions": 57,
+        "position": 10.964912280701755
       }
     ],
-    "avgPosition": 11.158154859967052,
-    "avgCTR": 0.060955518945634266,
+    "avgPosition": 11.0125,
+    "avgCTR": 0.06141304347826087,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-26T12:31:55.220Z"
+      "detectedAt": "2026-12-27T12:45:40.394Z"
     }
   ]
 }
