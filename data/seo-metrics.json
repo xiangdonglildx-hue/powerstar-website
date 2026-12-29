@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T18:27:53.067Z",
+  "lastUpdated": "2026-12-29T14:38:31.979Z",
   "gsc": {
     "indexedPages": 19,
     "totalSubmitted": 74,
@@ -18,17 +18,17 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 43,
+        "impressions": 46,
         "clicks": 4,
-        "ctr": 0.09302325581395349,
-        "position": 15.511627906976743
+        "ctr": 0.08695652173913043,
+        "position": 15.717391304347826
       },
       {
         "query": "android",
-        "impressions": 3,
+        "impressions": 2,
         "clicks": 1,
-        "ctr": 0.3333333333333333,
-        "position": 3.6666666666666665
+        "ctr": 0.5,
+        "position": 3
       },
       {
         "query": "any other",
@@ -36,6 +36,13 @@
         "clicks": 1,
         "ctr": 1,
         "position": 4
+      },
+      {
+        "query": "dime otra app",
+        "impressions": 3,
+        "clicks": 1,
+        "ctr": 0.3333333333333333,
+        "position": 1
       },
       {
         "query": "for mobiles",
@@ -60,10 +67,10 @@
       },
       {
         "query": "power star",
-        "impressions": 6,
+        "impressions": 7,
         "clicks": 1,
-        "ctr": 0.16666666666666666,
-        "position": 16.666666666666664
+        "ctr": 0.14285714285714285,
+        "position": 19.571428571428573
       },
       {
         "query": "real time voice changer android free",
@@ -92,6 +99,20 @@
         "clicks": 1,
         "ctr": 0.16666666666666666,
         "position": 17.166666666666668
+      },
+      {
+        "query": "sa android lang",
+        "impressions": 2,
+        "clicks": 1,
+        "ctr": 0.5,
+        "position": 5
+      },
+      {
+        "query": "tem para o celular",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 1
       },
       {
         "query": "на телефон",
@@ -123,10 +144,10 @@
       },
       {
         "query": "4k resolution wallpaper android",
-        "impressions": 5,
+        "impressions": 4,
         "clicks": 0,
         "ctr": 0,
-        "position": 17.8
+        "position": 18.75
       },
       {
         "query": "4k wallpaper android",
@@ -165,17 +186,17 @@
       },
       {
         "query": "android real time voice changer",
-        "impressions": 1,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
         "position": 18
       },
       {
         "query": "android voice changer real time",
-        "impressions": 2,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 29.5
+        "position": 21
       },
       {
         "query": "android wallpaper 4k",
@@ -270,10 +291,10 @@
       },
       {
         "query": "best voice changer for android",
-        "impressions": 5,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
-        "position": 10.6
+        "position": 11
       },
       {
         "query": "both samsung",
@@ -325,6 +346,13 @@
         "position": 27
       },
       {
+        "query": "en tiempo real",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 6
+      },
+      {
         "query": "es seguro",
         "impressions": 1,
         "clicks": 0,
@@ -337,41 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 4
-      },
-      {
-        "query": "free fire voice app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "query": "free voice changer app for android",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 11
-      },
-      {
-        "query": "free wale",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 4
-      },
-      {
-        "query": "give me a link to the app",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 2
       }
     ],
     "clicks": {
-      "last7Days": 29,
-      "last30Days": 113,
+      "last7Days": 28,
+      "last30Days": 117,
       "trend": [
-        1,
         2,
         2,
         4,
@@ -399,14 +398,14 @@
         5,
         4,
         4,
+        5,
         5
       ]
     },
     "impressions": {
-      "last7Days": 395,
-      "last30Days": 1874,
+      "last7Days": 403,
+      "last30Days": 1868,
       "trend": [
-        78,
         51,
         57,
         79,
@@ -434,16 +433,11 @@
         62,
         52,
         57,
-        85
+        85,
+        72
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-28",
-        "clicks": 1,
-        "impressions": 78,
-        "position": 10.564102564102564
-      },
       {
         "date": "2026-11-29",
         "clicks": 2,
@@ -611,10 +605,16 @@
         "clicks": 5,
         "impressions": 85,
         "position": 10.717647058823529
+      },
+      {
+        "date": "2026-12-27",
+        "clicks": 5,
+        "impressions": 72,
+        "position": 7.444444444444445
       }
     ],
-    "avgPosition": 10.869263607257205,
-    "avgCTR": 0.06029882604055496,
+    "avgPosition": 10.75,
+    "avgCTR": 0.0626338329764454,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,7 @@
       "change": 74.32432432432432,
       "threshold": 20,
       "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-28T15:40:53.799Z"
+      "detectedAt": "2026-12-29T14:38:32.442Z"
     }
   ]
 }
