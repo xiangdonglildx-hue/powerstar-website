@@ -1,15 +1,15 @@
 {
-  "detectedAt": "2026-12-29T14:38:32.442Z",
+  "detectedAt": "2026-12-30T13:45:30.787Z",
   "totalAnomalies": 1,
   "anomalies": [
     {
       "type": "indexing_drop",
       "severity": "P1",
       "metric": "indexedPages",
-      "change": 74.32432432432432,
+      "change": 71.62162162162163,
       "threshold": 20,
-      "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-29T14:38:32.442Z"
+      "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
+      "detectedAt": "2026-12-30T13:45:30.787Z"
     }
   ],
   "thresholds": {

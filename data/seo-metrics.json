@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T14:38:31.979Z",
+  "lastUpdated": "2026-12-30T13:45:30.201Z",
   "gsc": {
-    "indexedPages": 19,
+    "indexedPages": 21,
     "totalSubmitted": 74,
     "unindexedUrls": [
       "https://powerstarapps.com/es/products/thermometer.html",
@@ -18,10 +18,10 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 46,
+        "impressions": 45,
         "clicks": 4,
-        "ctr": 0.08695652173913043,
-        "position": 15.717391304347826
+        "ctr": 0.08888888888888889,
+        "position": 15.577777777777778
       },
       {
         "query": "android",
@@ -53,10 +53,10 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 11,
+        "impressions": 10,
         "clicks": 1,
-        "ctr": 0.09090909090909091,
-        "position": 7.545454545454546
+        "ctr": 0.1,
+        "position": 7.3
       },
       {
         "query": "more apps",
@@ -67,10 +67,10 @@
       },
       {
         "query": "power star",
-        "impressions": 7,
+        "impressions": 6,
         "clicks": 1,
-        "ctr": 0.14285714285714285,
-        "position": 19.571428571428573
+        "ctr": 0.16666666666666666,
+        "position": 21.166666666666668
       },
       {
         "query": "real time voice changer android free",
@@ -78,13 +78,6 @@
         "clicks": 1,
         "ctr": 1,
         "position": 29
-      },
-      {
-        "query": "real time voice changer for gaming android",
-        "impressions": 1,
-        "clicks": 1,
-        "ctr": 1,
-        "position": 1
       },
       {
         "query": "real time voice changer mobile",
@@ -185,6 +178,13 @@
         "position": 9.5
       },
       {
+        "query": "android live voice changer",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 20
+      },
+      {
         "query": "android real time voice changer",
         "impressions": 2,
         "clicks": 0,
@@ -246,6 +246,13 @@
         "clicks": 0,
         "ctr": 0,
         "position": 8.833333333333332
+      },
+      {
+        "query": "appraise thermometer online",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 8
       },
       {
         "query": "başka",
@@ -358,20 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 1
-      },
-      {
-        "query": "for android?",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 4
       }
     ],
     "clicks": {
-      "last7Days": 28,
-      "last30Days": 117,
+      "last7Days": 31,
+      "last30Days": 123,
       "trend": [
-        2,
         2,
         4,
         1,
@@ -399,14 +398,14 @@
         4,
         4,
         5,
-        5
+        5,
+        8
       ]
     },
     "impressions": {
-      "last7Days": 403,
-      "last30Days": 1868,
+      "last7Days": 418,
+      "last30Days": 1907,
       "trend": [
-        51,
         57,
         79,
         55,
@@ -434,16 +433,11 @@
         52,
         57,
         85,
-        72
+        72,
+        90
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-29",
-        "clicks": 2,
-        "impressions": 51,
-        "position": 11.843137254901961
-      },
       {
         "date": "2026-11-30",
         "clicks": 2,
@@ -611,10 +605,16 @@
         "clicks": 5,
         "impressions": 72,
         "position": 7.444444444444445
+      },
+      {
+        "date": "2026-12-28",
+        "clicks": 8,
+        "impressions": 90,
+        "position": 7.133333333333334
       }
     ],
-    "avgPosition": 10.75,
-    "avgCTR": 0.0626338329764454,
+    "avgPosition": 10.550078657577346,
+    "avgCTR": 0.06449921342422653,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -669,10 +669,10 @@
       "type": "indexing_drop",
       "severity": "P1",
       "metric": "indexedPages",
-      "change": 74.32432432432432,
+      "change": 71.62162162162163,
       "threshold": 20,
-      "details": "Indexing gap: only 19 of 74 pages indexed (74.3% unindexed)",
-      "detectedAt": "2026-12-29T14:38:32.442Z"
+      "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
+      "detectedAt": "2026-12-30T13:45:30.787Z"
     }
   ]
 }
