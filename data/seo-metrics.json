@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:45:30.201Z",
+  "lastUpdated": "2026-12-31T13:59:05.526Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -18,17 +18,17 @@
     "topKeywords": [
       {
         "query": "real time voice changer android",
-        "impressions": 45,
+        "impressions": 48,
         "clicks": 4,
-        "ctr": 0.08888888888888889,
-        "position": 15.577777777777778
+        "ctr": 0.08333333333333333,
+        "position": 15.75
       },
       {
         "query": "android",
-        "impressions": 2,
+        "impressions": 5,
         "clicks": 1,
-        "ctr": 0.5,
-        "position": 3
+        "ctr": 0.2,
+        "position": 4.2
       },
       {
         "query": "any other",
@@ -106,6 +106,13 @@
         "clicks": 1,
         "ctr": 1,
         "position": 1
+      },
+      {
+        "query": "бесплатно",
+        "impressions": 1,
+        "clicks": 1,
+        "ctr": 1,
+        "position": 2
       },
       {
         "query": "на телефон",
@@ -234,6 +241,13 @@
         "position": 4
       },
       {
+        "query": "app",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 5
+      },
+      {
         "query": "app to change your voice",
         "impressions": 1,
         "clicks": 0,
@@ -351,27 +365,12 @@
         "clicks": 0,
         "ctr": 0,
         "position": 27
-      },
-      {
-        "query": "en tiempo real",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 6
-      },
-      {
-        "query": "es seguro",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 1
       }
     ],
     "clicks": {
-      "last7Days": 31,
-      "last30Days": 123,
+      "last7Days": 32,
+      "last30Days": 127,
       "trend": [
-        2,
         4,
         1,
         2,
@@ -399,14 +398,14 @@
         4,
         5,
         5,
-        8
+        8,
+        6
       ]
     },
     "impressions": {
-      "last7Days": 418,
-      "last30Days": 1907,
+      "last7Days": 440,
+      "last30Days": 1934,
       "trend": [
-        57,
         79,
         55,
         57,
@@ -434,16 +433,11 @@
         57,
         85,
         72,
-        90
+        90,
+        84
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-11-30",
-        "clicks": 2,
-        "impressions": 57,
-        "position": 15.035087719298245
-      },
       {
         "date": "2026-12-01",
         "clicks": 4,
@@ -611,10 +605,16 @@
         "clicks": 8,
         "impressions": 90,
         "position": 7.133333333333334
+      },
+      {
+        "date": "2026-12-29",
+        "clicks": 6,
+        "impressions": 84,
+        "position": 6.678571428571429
       }
     ],
-    "avgPosition": 10.550078657577346,
-    "avgCTR": 0.06449921342422653,
+    "avgPosition": 10.249741468459153,
+    "avgCTR": 0.0656670113753878,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,7 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2026-12-30T13:45:30.787Z"
+      "detectedAt": "2026-12-31T13:59:06.122Z"
     }
   ]
 }
