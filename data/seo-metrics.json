@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:35:14.552Z",
+  "lastUpdated": "2027-01-02T13:05:45.157Z",
   "gsc": {
     "indexedPages": 21,
     "totalSubmitted": 74,
@@ -53,10 +53,10 @@
       },
       {
         "query": "live voice changer for gaming android",
-        "impressions": 9,
+        "impressions": 10,
         "clicks": 1,
-        "ctr": 0.1111111111111111,
-        "position": 7.111111111111111
+        "ctr": 0.1,
+        "position": 7.1
       },
       {
         "query": "more apps",
@@ -67,10 +67,10 @@
       },
       {
         "query": "power star",
-        "impressions": 6,
+        "impressions": 5,
         "clicks": 1,
-        "ctr": 0.16666666666666666,
-        "position": 23.5
+        "ctr": 0.2,
+        "position": 26.4
       },
       {
         "query": "real time voice changer android free",
@@ -88,10 +88,10 @@
       },
       {
         "query": "real-time voice changer android for gaming",
-        "impressions": 3,
+        "impressions": 4,
         "clicks": 1,
-        "ctr": 0.3333333333333333,
-        "position": 9.666666666666666
+        "ctr": 0.25,
+        "position": 7.5
       },
       {
         "query": "sa android lang",
@@ -112,6 +112,13 @@
         "impressions": 1,
         "clicks": 1,
         "ctr": 1,
+        "position": 2
+      },
+      {
+        "query": "где скачать",
+        "impressions": 2,
+        "clicks": 1,
+        "ctr": 0.5,
         "position": 2
       },
       {
@@ -270,7 +277,7 @@
       },
       {
         "query": "best 4k wallpaper for android",
-        "impressions": 3,
+        "impressions": 2,
         "clicks": 0,
         "ctr": 0,
         "position": 9
@@ -284,10 +291,10 @@
       },
       {
         "query": "best voice changer app for android",
-        "impressions": 2,
+        "impressions": 1,
         "clicks": 0,
         "ctr": 0,
-        "position": 19.5
+        "position": 28
       },
       {
         "query": "best voice changer app for android during call",
@@ -295,13 +302,6 @@
         "clicks": 0,
         "ctr": 0,
         "position": 35
-      },
-      {
-        "query": "best voice changer app for free fire",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 7
       },
       {
         "query": "best voice changer for android",
@@ -368,10 +368,9 @@
       }
     ],
     "clicks": {
-      "last7Days": 37,
-      "last30Days": 132,
+      "last7Days": 42,
+      "last30Days": 140,
       "trend": [
-        1,
         2,
         4,
         3,
@@ -399,14 +398,14 @@
         5,
         8,
         6,
+        9,
         9
       ]
     },
     "impressions": {
-      "last7Days": 455,
-      "last30Days": 1922,
+      "last7Days": 457,
+      "last30Days": 1926,
       "trend": [
-        55,
         57,
         52,
         81,
@@ -434,16 +433,11 @@
         72,
         90,
         84,
-        67
+        67,
+        59
       ]
     },
     "dailyTrend": [
-      {
-        "date": "2026-12-02",
-        "clicks": 1,
-        "impressions": 55,
-        "position": 20.236363636363638
-      },
       {
         "date": "2026-12-03",
         "clicks": 2,
@@ -611,10 +605,16 @@
         "clicks": 9,
         "impressions": 67,
         "position": 6.686567164179104
+      },
+      {
+        "date": "2026-12-31",
+        "clicks": 9,
+        "impressions": 59,
+        "position": 8.406779661016948
       }
     ],
-    "avgPosition": 9.92143600416233,
-    "avgCTR": 0.06867845993756504,
+    "avgPosition": 9.580477673935619,
+    "avgCTR": 0.07268951194184839,
     "coverageErrors": [
       {
         "url": "https://powerstarapps.com/blog/best-free-thermometer-apps-android.html",
@@ -672,7 +672,16 @@
       "change": 71.62162162162163,
       "threshold": 20,
       "details": "Indexing gap: only 21 of 74 pages indexed (71.6% unindexed)",
-      "detectedAt": "2027-01-01T14:35:15.031Z"
+      "detectedAt": "2027-01-02T13:05:45.629Z"
+    },
+    {
+      "type": "position_drop",
+      "severity": "P2",
+      "metric": "topKeywords.best voice changer app for android",
+      "change": 8.5,
+      "threshold": 5,
+      "details": "1 keywords dropped >5 positions. Worst: \"best voice changer app for android\" from 19.5 to 28.0",
+      "detectedAt": "2027-01-02T13:05:45.629Z"
     }
   ]
 }
